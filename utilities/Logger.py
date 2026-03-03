@@ -15,6 +15,29 @@ class log_generator_class:
         return logger
 
 
+
+# import logging
+#
+# class log_generator_class:
+#
+#     @staticmethod
+#     def log_gen_method():
+#
+#         logger = logging.getLogger("CredKartLogger")
+#         logger.setLevel(logging.INFO)
+#         logger.propagate = False   # 🔥 Very Important
+#
+#         if not logger.handlers:
+#             file_handler = logging.FileHandler(".\\Logs\\CredKart.log")
+#
+#             formatter = logging.Formatter(
+#                 '%(asctime)s - %(levelname)s - %(funcName)s - %(lineno)d - %(message)s'
+#             )
+#
+#             file_handler.setFormatter(formatter)
+#             logger.addHandler(file_handler)
+#
+#         return logger
 """
 log level : 
 

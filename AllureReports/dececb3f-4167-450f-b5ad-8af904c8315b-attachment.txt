@@ -1,0 +1,12 @@
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:192 Testcase test_Credkart_login_002 is started
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:194 Opening browser and getting https://automation.credence.in/register
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:197 Generated fake data for username--> kellyronald and email --> nunezandrew@example.org
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:201 Entering the Username--> kellyronald
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:204 Entering the Email--> nunezandrew@example.org
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:207 Entering the Password
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:210 Entering the Confirm Password
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:213 Clicking on register button
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:217 User registration successful and taking screenshot
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:222 Clicking on menu button
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:224 Clicking on logout button
+[32mINFO    [0m root:test_Credkart_user_profile_001.py:233 Testcase test_Credkart_registration_003 is completed

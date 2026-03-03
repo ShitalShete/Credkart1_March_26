@@ -27,6 +27,7 @@ Testcases :
 Mostly all you are Sanity and Smoke testcases are in automation list.
 
 """
+import time
 
 import allure
 import pytest
@@ -149,6 +150,7 @@ class Test_User_Profile :
         #     assert False, "User Login Fail"
 
         self.log.info(f"Checking the login status")
+      #  time.sleep(5)
         if self.lp.verify_menu_button_visibility() == "pass":
             self.log.info(f"User login successful and taking screenshot")
             self.driver.save_screenshot(f".\\Screenshots\\User Login Successful_{self.email}.png")

@@ -43,6 +43,7 @@ def browser_setup(request): # function
         print("\nOpening chrome headless browser")
         chrome_options = webdriver.ChromeOptions()
         chrome_options.add_argument("--headless")
+     #   chrome_options.add_argument("--window-size=1920,1080")
         driver = webdriver.Chrome(options = chrome_options)
     else:
         chrome_options = webdriver.ChromeOptions()
